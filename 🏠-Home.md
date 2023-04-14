@@ -7,9 +7,10 @@
 | 이름 | Git 및 Blog | 포지션 및 역할 |
 | --- | --- | --- |
 | 김연석 | https://github.com/tastekim | PL,BE |
+| 김성현 | https://github.com/rtg1014 | BE |
 | 김영건 | https://github.com/Goldenprevue | FE |
 | 신수정 | https://github.com/new-crystal | FE |
-| 김성현 | https://github.com/rtg1014 | BE |
+
 
 
 # About U-wreckar!
