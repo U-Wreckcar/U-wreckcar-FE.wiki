@@ -1,4 +1,4 @@
-# 🌱 프로젝트 구조
+##  🌱 프로젝트 구조
 
 ```
 .
@@ -140,3 +140,49 @@
     └── type
         └── Modal.ts
 ```
+
+
+##  🎄 프로젝트 설명
+![screencapture-utm-works-2023-04-17-20_16_34](https://user-images.githubusercontent.com/109053875/232470474-786ae768-7740-41eb-b70c-63274fb1b203.png)
+### 렌더 페이지
+- 기능 미리보기 뷰
+- 기능 체험하기 
+
+![제목 없는 디자인](https://user-images.githubusercontent.com/109053875/232473405-0ec4f53b-a561-4e63-b93f-678275500510.gif)
+
+### 로그인 && 회원가입 && 비밀번호 찾기
+- 회원가입, 비밀번호 찾기 이메일 인증번호 확인
+- 로그인 아이디 기억하기
+- react-hook-form을 이용한 유효성 검사
+
+![screencapture-utm-works-createutm-2023-04-17-20_20_59](https://user-images.githubusercontent.com/109053875/232473562-309cc445-e653-413e-934f-39dd77ffb6bc.png)
+![화면_기록_2023-04-17_오후_8_48_16_AdobeExpress](https://user-images.githubusercontent.com/109053875/232475919-aa474f9c-8ffc-42d3-a56d-d8f8c9c2aa20.gif)
+
+### UTM 생성
+- react-hook-form을 이용한 유효성 검사
+- datalist를 이용한 input list 제공
+- pending 상태를 이용한 loading 상태 구현
+- 클립보드로 복사하기 기능 구현
+- 반응형 CSS
+- tooltip과 placeholder을 이용한 input 값 설명
+
+![제목 없는 디자인 (2)](https://user-images.githubusercontent.com/109053875/232476994-a65d5ebc-1307-45ea-92a6-04c93ba50ef7.gif)
+
+### 기존 UTM 추가
+- 기존 UTM 개별 업로드 && 엑셀을 이용한 대량 업로드 기능 구현
+- form data를 이용한 파일 서버 전송
+
+<img width="1511" alt="스크린샷 2023-04-17 오후 8 20 52" src="https://user-images.githubusercontent.com/109053875/232476146-450c7dba-ff7b-4af9-956b-d4d755a448bd.png">
+
+### 메인 페이지
+- react-table을 이용한 table data 관리
+- filter 기능 구현
+- 메모 수정 기능 구현
+- 체크박스를 이용한 UTM 삭제하기, 추출하기 기능 구현
+- 클립보드로 복사하기 기능 구현
+
+### 유저 페이지
+<img width="1512" alt="스크린샷 2023-04-17 오후 8 22 45" src="https://user-images.githubusercontent.com/109053875/232477246-3525eef7-1c41-445a-a94c-91a172411f3b.png">
+- 유저 조회 기능 구현
+- 로그아웃 기능 구현
+- 회원 탈퇴 기능 구현
