@@ -144,7 +144,7 @@
 ```
 
 
-##  🎄 프로젝트 설명
+## 🌴 프로젝트 설명
 
 <img width="1000" alt="스크린샷 2023-04-17 오후 8 20 52" src="https://user-images.githubusercontent.com/109053875/232470474-786ae768-7740-41eb-b70c-63274fb1b203.png">
 
