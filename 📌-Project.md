@@ -1,4 +1,6 @@
-##  🌱 프로젝트 구조
+##  🌱 와이어 프레임
+[유렉카 피그마 보러가기](https://www.figma.com/file/19K6T2yKIyFxRz4wIvrJfe/%EC%9C%A0%EB%A0%89%EC%B9%B4-fe%2Fde?node-id=2-4464&t=DCPI2oQ4ATFVlkpJ-0)
+## 🪴 프로젝트 구조
 
 ```
 .
